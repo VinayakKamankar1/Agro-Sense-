@@ -5,7 +5,7 @@ A comprehensive agricultural management system that combines AI-powered chatbot 
 ## 🚀 Features
 
 ### 🤖 AI Chatbot Assistant
-- **Multi-language Support**: English and Hindi language support
+- **Multi-language Support**: English and Hindi languages support
 - **Image Analysis**: Upload plant/crop images for visual disease detection and analysis
 - **Agricultural Expertise**: Specialized knowledge base for farming practices, pest control, and crop management
 - **Secure API Integration**: Server-side Google Gemini API integration for secure AI processing
