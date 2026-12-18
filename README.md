@@ -16,7 +16,7 @@ A comprehensive agricultural management system that combines AI-powered chatbot 
 - **Real-time Predictions**: Dynamic yield estimation based on current conditions
 
 ### 🌤️ Weather Monitoring
-- **Real-time Weather Data**: Current weather conditions and forecasts
+- **Real-time Weather Data**: Current weather conditions and forecast
 - **Agricultural Metrics**: Temperature, humidity, rainfall, and wind speed monitoring
 - **Farming Recommendations**: Weather-based farming suggestions
 
